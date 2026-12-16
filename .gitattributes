@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.json -text
+*.pt -text
+*.png -text
+*.sb3 -text
+*.npz -text

@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+runs/
+*.npz
+*.zip
+outputs/*
+!outputs/像素绘梦2·封面.png
+*.pyc
