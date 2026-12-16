@@ -1,0 +1,10 @@
+像素绘梦　196,608 张 64 × 64 RGB 合成头像及其 17 组属性标签
+生成工具　PixelDream
+数据与标签　CC0 1.0　https://creativecommons.org/publicdomain/zero/1.0/
+
+下载　https://github.com/nekokiana/PixelDream/releases/download/v1.0.0/PixelDreams-CC0-196608.zip
+不使用压缩包时，从源码根目录运行 python work/training_v2_5/atlas.py data
+运行 python check_data.py 检查摘要与格式。
+
+3744ee2a73599b76e8fef491d4144e9b8a4b6b8a57e0d455c066046845cf31de  PixelDreams-CC0-196608.zip
+1b7179c4551ccba7c4f2189b18951813688fa72c33e554e1cfb257db67d4896d  work/training_v2_5/trainset.npz
