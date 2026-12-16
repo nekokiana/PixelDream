@@ -1,0 +1,10 @@
+{
+  "name": "dream96",
+  "dataset": "work/training_v2_5/trainset.npz",
+  "device": "auto",
+  "epochs": 24,
+  "batch": 256,
+  "denoiser_steps": 20000,
+  "noise_batch": 1536,
+  "whitening": 0.5
+}
